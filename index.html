@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Statistik Efektivitas Penggunaan QRIS</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background-color: #f4f7f6;
+            color: #333;
+        }
+        .container {
+            max-width: 1200px;
+            margin: auto;
+            background: #fff;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+        }
+        h1 {
+            color: #007bff;
+            text-align: center;
+            margin-bottom: 5px;
+            font-size: 2.2em;
+        }
+        h2 {
+            border-bottom: 2px solid #007bff;
+            padding-bottom: 5px;
+            margin-top: 30px;
+            color: #0056b3;
+            font-size: 1.6em;
+        }
+        h3 {
+            color: #28a745;
+            margin-top: 25px;
+            font-size: 1.3em;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        }
+        th, td {
+            padding: 12px 15px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+        th {
+            background-color: #007bff;
+            color: white;
+            text-transform: uppercase;
+            font-weight: 600;
+        }
+        tr:nth-child(even) {
+            background-color: #f8f8f8;
+        }
+        .summary-box {
+            display: flex;
+            justify-content: space-around;
+            margin-bottom: 30px;
+            flex-wrap: wrap;
+        }
+        .summary-item {
+            background-color: #e9f7ef;
+            color: #28a745;
+            padding: 20px;
+            border-radius: 8px;
+            text-align: center;
+            flex: 1;
+            min-width: 250px;
+            margin: 10px;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+        }
+        .summary-item strong {
+            display: block;
+            font-size: 2.5em;
+            margin-top: 5px;
+        }
+        .citation {
+            font-size: 0.8em;
+            color: #6c757d;
+            margin-top: 20px;
+            text-align: right;
+            display: block;
+        }
+        .small-table-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+        .small-table {
+            flex: 1 1 calc(50% - 20px); /* 2 tables per row on large screens */
+            min-width: 300px; /* Minimum width for small screens */
+        }
+        .small-table table th {
+            background-color: #6c757d;
+        }
+        .small-table:nth-child(2n) table th {
+             background-color: #ffc107;
+             color: #333;
+        }
+        .small-table:nth-child(3) table th {
+             background-color: #17a2b8;
+        }
+        .small-table:nth-child(4) table th {
+             background-color: #dc3545;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Analisis Data Statistik Efektivitas Penggunaan QRIS</h1>
+        <p style="text-align: center; font-style: italic; margin-bottom: 30px;">
+            Berdasarkan Studi Kasus Customer Gen Z di Bandar Lampung
+        </p>
+
+        <h2>1. Statistik Ringkasan Pengguna QRIS (2022-2024)</h2>
+        <div class="summary-box">
+            <div class="summary-item">
+                Mean (Rata-rata)
+                <strong>35.013.922</strong>
+                <p>Jumlah Pengguna Bulanan</p>
+            </div>
+            <div class="summary-item">
+                Median (Nilai Tengah)
+                <strong>36.983.687</strong>
+                <p>Data ke-18 (Juni 2023)</p>
+            </div>
+            <div class="summary-item">
+                Standar Deviasi
+                <strong>11.339.958</strong>
+                <p>Variasi Data</p>
+            </div>
+        </div>
+        
+        <h2>2. Data Lengkap: Pengguna QRIS Tahun 2022-2024</h2>
+        <p>Tren peningkatan pengguna QRIS menunjukkan kenaikan yang konsisten, dari 14,9 juta pengguna di awal 2022 hingga mencapai 55 juta pengguna pada akhir 2024.</p>
+        <table>
+            <thead>
+                <tr>
+                    <th>Tahun</th>
+                    <th>Bulan</th>
+                    <th>Pengguna QRIS</th>
+                    <th>Tahun</th>
+                    <th>Bulan</th>
+                    <th>Pengguna QRIS</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td>2022</td><td>1</td><td>14,935,964</td><td>2023</td><td>8</td><td>40,048,608</td></tr>
+                <tr><td>2022</td><td>2</td><td>16,408,320</td><td>2023</td><td>9</td><td>41,838,832</td></tr>
+                <tr><td>2022</td><td>3</td><td>17,882,003</td><td>2023</td><td>10</td><td>43,437,348</td></tr>
+                <tr><td>2022</td><td>4</td><td>19,182,003</td><td>2023</td><td>11</td><td>45,026,629</td></tr>
+                <tr><td>2022</td><td>5</td><td>20,654,959</td><td>2023</td><td>12</td><td>45,777,525</td></tr>
+                <tr><td>2022</td><td>6</td><td>21,170,830</td><td>2024</td><td>1</td><td>46,365,586</td></tr>
+                <tr><td>2022</td><td>7</td><td>22,159,842</td><td>2024</td><td>2</td><td>46,984,881</td></tr>
+                <tr><td>2022</td><td>8</td><td>23,710,194</td><td>2024</td><td>3</td><td>48,118,429</td></tr>
+                <tr><td>2022</td><td>9</td><td>25,157,506</td><td>2024</td><td>4</td><td>48,896,559</td></tr>
+                <tr><td>2022</td><td>10</td><td>26,605,930</td><td>2024</td><td>5</td><td>49,760,893</td></tr>
+                <tr><td>2022</td><td>11</td><td>27,486,390</td><td>2024</td><td>6</td><td>50,500,465</td></tr>
+                <tr><td>2022</td><td>12</td><td>28,755,605</td><td>2024</td><td>7</td><td>51,428,597</td></tr>
+                <tr><td>2023</td><td>1</td><td>29,789,597</td><td>2024</td><td>8</td><td>52,553,845</td></tr>
+                <tr><td>2023</td><td>2</td><td>30,878,511</td><td>2024</td><td>9</td><td>53,303,816</td></tr>
+                <tr><td>2023</td><td>3</td><td>32,411,589</td><td>2024</td><td>10</td><td>54,213,807</td></tr>
+                <tr><td>2023</td><td>4</td><td>34,294,810</td><td>2024</td><td>11</td><td>55,018,773</td></tr>
+                <tr><td>2023</td><td>5</td><td>35,802,932</td><td></td><td></td><td></td></tr>
+                <tr><td>2023</td><td>6</td><td>36,983,687</td><td></td><td></td><td></td></tr>
+                <tr><td>2023</td><td>7</td><td>38,239,434</td><td></td><td></td><td></td></tr>
+            </tbody>
+        </table>
+        <span class="citation">[Sumber: Tabel 1. Pengguna QRIS Tahun 2022-2024, VOL+4+NO+2+MEI+2025+HAL+295-318.pdf]</span>
+
+        <h2>3. Data Responden: Frekuensi, Jenis Pembelian, Alasan, dan Kendala Penggunaan QRIS</h2>
+        <div class="small-table-container">
+
+            <div class="small-table">
+                <h3>Frekuensi Penggunaan QRIS Sehari-hari</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Kategori</th>
+                            <th>Frekuensi</th>
+                            <th>Persentase</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Sangat Sering</td><td>27</td><td>50%</td></tr>
+                        <tr><td>Sering</td><td>15</td><td>27.8%</td></tr>
+                        <tr><td>Kadang-Kadang</td><td>11</td><td>20.4%</td></tr>
+                        <tr><td>Jarang</td><td>1</td><td>1.9%</td></tr>
+                    </tbody>
+                </table>
+                <p style="font-style: italic; margin-top: 10px;">Mayoritas responden (50%) menggunakan QRIS dengan kategori "Sangat Sering".</p>
+            </div>
+
+            <div class="small-table">
+                <h3>Jenis Barang yang Dibeli Menggunakan QRIS</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Kategori</th>
+                            <th>Frekuensi</th>
+                            <th>Persentase</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Makanan & Minuman</td><td>26</td><td>48.1%</td></tr>
+                        <tr><td>Fashion & Style</td><td>16</td><td>29.6%</td></tr>
+                        <tr><td>Semua Jenis</td><td>7</td><td>13.0%</td></tr>
+                        <tr><td>Pembiayaan Tagihan Listrik</td><td>3</td><td>5.6%</td></tr>
+                        <tr><td>Online Shopping</td><td>2</td><td>3.7%</td></tr>
+                    </tbody>
+                </table>
+                <p style="font-style: italic; margin-top: 10px;">Penggunaan QRIS paling banyak didominasi oleh transaksi "Makanan & Minuman".</p>
+            </div>
+            
+            <div class="small-table">
+                <h3>Alasan Utama Penggunaan QRIS</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Kategori</th>
+                            <th>Frekuensi</th>
+                            <th>Persentase</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Proses Cepat & Praktis</td><td>40</td><td>74%</td></tr>
+                        <tr><td>Tidak Pernah Membawa Uang Tunai</td><td>8</td><td>14.5%</td></tr>
+                        <tr><td>Banyak Tempat Menerima QR</td><td>3</td><td>5.6%</td></tr>
+                        <tr><td>Ada Promo/Cashback</td><td>2</td><td>3.7%</td></tr>
+                        <tr><td>Mudah Melihat Catatan</td><td>1</td><td>1.9%</td></tr>
+                    </tbody>
+                </table>
+                <p style="font-style: italic; margin-top: 10px;">Alasan utama responden memilih QRIS adalah "Proses Cepat & Praktis".</p>
+            </div>
+
+            <div class="small-table">
+                <h3>Kendala yang Dihadapi Saat Menggunakan QRIS</h3>
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Kategori</th>
+                            <th>Frekuensi</th>
+                            <th>Persentase</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Koneksi Internet Tidak Stabil</td><td>17</td><td>31.5%</td></tr>
+                        <tr><td>Tidak Pernah Terjadi Kendala</td><td>17</td><td>31.5%</td></tr>
+                        <tr><td>Kode QR tidak Terbaca</td><td>15</td><td>27.8%</td></tr>
+                        <tr><td>Tidak Ada Kuota</td><td>3</td><td>5.6%</td></tr>
+                        <tr><td>Ada Potongan dari Bank</td><td>2</td><td>3.7%</td></tr>
+                    </tbody>
+                </table>
+                <p style="font-style: italic; margin-top: 10px;">Kendala teknis seperti "Koneksi Internet Tidak Stabil" adalah masalah utama yang dihadapi.</p>
+            </div>
+            
+        </div>
+        <span class="citation">[Sumber: Tabel 3, 4, 5, 6, VOL+4+NO+2+MEI+2025+HAL+295-318.pdf]</span>
+        
+        <br>
+        <h2>Kesimpulan Efektivitas</h2>
+        <p>Berdasarkan analisis efektivitas yang dilakukan dalam penelitian ini, didapatkan hasil efektivitas > 100% (210%) yang menandakan bahwa penggunaan QRIS “Sangat Efektif” dalam rangka mendorong perkembangan ekonomi Digital.</p>
+    </div>
+
+</body>
+</html>
